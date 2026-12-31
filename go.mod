@@ -1,5 +1,5 @@
 module github.com/Kavuti/go-service-utils
 
-go 1.21.7
+go 1.25.0
 
-require golang.org/x/text v0.15.0
+require golang.org/x/text v0.39.0
